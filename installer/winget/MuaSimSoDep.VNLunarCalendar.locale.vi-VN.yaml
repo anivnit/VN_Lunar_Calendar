@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+PackageIdentifier: MuaSimSoDep.VNLunarCalendar
+PackageVersion: 1.0.0.0
+PackageLocale: vi-VN
+Publisher: MuaSimSoDep.Com
+PublisherUrl: https://muasimsodep.com
+PublisherSupportUrl: http://github.com/anivnit/lichamvn
+Author: Phước Tiến
+PackageName: VN Lunar Calendar
+PackageUrl: https://muasimsodep.com
+License: Freeware
+Copyright: © 2027 MuaSimSoDep.Com. All rights reserved.
+ShortDescription: Lịch Âm Việt Nam siêu nhẹ cho đồng hồ Taskbar Windows 10/11.
+Description: >-
+  VN Lunar Calendar thay thế khay lịch mặc định khi bấm đồng hồ taskbar trên Windows 10/11,
+  tự đồng bộ giao diện Sáng/Tối và màu nhấn Windows. Hỗ trợ đầy đủ Âm lịch Việt Nam 1950–2150
+  (thuật toán Hồ Ngọc Đức), Can Chi, Đêm Giao thừa, 24 Tiết khí, Ngày & Giờ Hoàng Đạo, Đổi ngày
+  Âm ↔ Dương, Quản lý sự kiện cá nhân (Sao lưu/Nhập file), nhắc trước 1/3/7 ngày và icon khay số ngày âm.
+Tags:
+  - lich-am
+  - lunar-calendar
+  - vietnamese-calendar
+  - taskbar
+  - windows-11
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0

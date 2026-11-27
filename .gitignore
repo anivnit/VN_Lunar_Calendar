@@ -1,0 +1,11 @@
+# Build & release outputs
+build/
+release/
+*.exe
+*.obj
+*.o
+*.res
+build_error.log
+
+# Local personal data & scratch exports
+events.txt
